@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音视频分析"
+  short_description: "从抖音链接或本地视频抽取画面，按时间整理重点与操作步骤"
+  default_prompt: "请用 $douyin-video 看这条视频，按时间列出值得复用的步骤和画面依据。"
